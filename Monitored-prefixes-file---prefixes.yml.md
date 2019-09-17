@@ -1,15 +1,15 @@
 In config.yml it is possible to specify one or more files (under `monitoredPrefixesFiles`) containing the list of prefixes to monitor. By default the list is contained in prefixes.yml which it looks like the following:
-`165.254.255.0/24:`
-  `description: Job`
-  `asn: 15562`
-  `ignoreMorespecifics: false`
-  `ignore: false`
+`165.254.255.0/24:
+  description: Job
+  asn: 15562
+  ignoreMorespecifics: false
+  ignore: false
  
-`192.147.168.0/24:`
-  `description: Job`
-  `asn: 15562`
-  `ignoreMorespecifics: false`
-  `ignore: false`
+192.147.168.0/24:
+  description: Job
+  asn: 15562
+  ignoreMorespecifics: false
+  ignore: false`
 
 Each prefix has its own block (don't forget the semicolon) containing:
 * description - what will be displayed in the alerts in case something goes wrong with this prefix
