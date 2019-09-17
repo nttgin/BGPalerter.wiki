@@ -1,6 +1,7 @@
 In config.yml it is possible to specify one or more files (under `monitoredPrefixesFiles`) containing the list of prefixes to monitor. By default the list is contained in prefixes.yml which it looks like the following:
 
-```165.254.255.0/24:
+```
+165.254.255.0/24:
   description: Job
   asn: 15562
   ignoreMorespecifics: false
