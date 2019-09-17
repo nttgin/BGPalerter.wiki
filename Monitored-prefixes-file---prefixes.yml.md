@@ -2,13 +2,13 @@ In config.yml it is possible to specify one or more files (under `monitoredPrefi
 
 ```
 165.254.255.0/24:
-  description: Job
+  description: Amsterdam PoP
   asn: 15562
   ignoreMorespecifics: false
   ignore: false
  
 192.147.168.0/24:
-  description: Job
+  description: Job's home
   asn: 15562
   ignoreMorespecifics: false
   ignore: false
