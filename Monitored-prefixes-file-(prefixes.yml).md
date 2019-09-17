@@ -17,9 +17,9 @@ In config.yml it is possible to specify one or more files (under `monitoredPrefi
 ```
 
 Each prefix has its own block (don't forget the semicolon) containing:
-* description - what will be displayed in the alerts in case something goes wrong with this prefix
+* description - what will be displayed in the alerts in case something goes wrong with this prefix (mandatory)
 * group - the group of users that will receive the alert (default: "default")
-* asn - the origin AS that will be considered as valid status
+* asn - the origin AS that will be considered as valid status (mandatory)
 * ignoreMorespecifics - a boolean flag to ignore alerts on more specific prefixes (default: false)
 * ignore - a boolean flag to ignore alerts on the prefix (default: false)
 
